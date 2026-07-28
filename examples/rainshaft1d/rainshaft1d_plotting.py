@@ -84,16 +84,16 @@ def main(
     massmoms = pyzarr.get_massmoms(dataset, config["ntime"], gbxs["ndims"])
 
     # plot figures
-    savename = savefigpath / "rshaft1d_totnsupers.png"
+    savename = savefigpath / "rshaft1d_totnsupers.svg"
     pltmoms.plot_totnsupers(time, totnsupers, savename=savename)
     plt.show()
 
-    savename = savefigpath / "rshaft1d_domainmassmoms.png"
+    savename = savefigpath / "rshaft1d_domainmassmoms.svg"
     pltmoms.plot_domainmassmoments(time, massmoms, savename=savename)
     plt.show()
 
     nsample = 500
-    savename = savefigpath / "rshaft1d_randomsample.png"
+    savename = savefigpath / "rshaft1d_randomsample.svg"
     pltsds.plot_randomsample_superdrops(time, superdrops, nsample, savename=savename)
     plt.show()
 
